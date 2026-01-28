@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "sass": "sass scss:css --watch",
-  "serve": "live-server dist",
+    "serve": "live-server dist",
     "dev": "concurrently \"npm run sass\" \"npm run serve\""
   },
   "repository": {
